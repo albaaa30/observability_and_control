@@ -1,0 +1,58 @@
+
+# Entorno virtual
+.venv/
+venv/
+
+# Python
+__pycache__/
+*.py[cod]
+*.egg-info/
+.pytest_cache/
+.mypy_cache/
+.ruff_cache/
+
+# IDE
+.idea/
+.vscode/
+
+# Variables de entorno y claves privadas
+.env
+.env.*
+!.env.example
+*.key
+config_with_key.toml
+
+# Archivos de compilacion
+build/
+dist/
+
+# Modelos y checkpoints locales
+/models/
+
+# Datasets procesados y caches
+/data/processed/
+**/cache-*.arrow
+.cache/
+
+# Resultados experimentales originales
+/results/
+
+# Logs operativos
+/logs/
+*.log
+
+# Bases de datos y caches locales
+*.db
+
+# Copias de seguridad
+codigo*.zip
+/codigo_actual/
+/zips_NOsubir/
+
+# Inventarios temporales
+/estructura_models.txt
+/estructura_results.txt
+
+# Sistema operativo
+.DS_Store
+Thumbs.db
