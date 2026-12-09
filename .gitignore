@@ -59,3 +59,6 @@ Thumbs.db
 
 # tools
 tools/reorganizar_experimentos.py
+
+ # other
+ /pruebas_simples.py
