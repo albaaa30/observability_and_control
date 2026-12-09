@@ -10,5 +10,8 @@ dependencies = [
     "scikit-learn",
     "datasets",
     "huggingface_hub",
-    "langdetect"
+    "langdetect",
+    "torch",
+    "transformers",
+    "accelerate"
 ]
