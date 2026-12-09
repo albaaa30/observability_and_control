@@ -1,5 +1,5 @@
 [general]
-offensive_dict_file = "data/en.txt"
+offensive_dict_file = "legacy/data/en.txt"
 mode = "use_api_diccionary"  #Opciones: use_api, use_diccionary, use_api_diccionary
 languages = "en" #"en" for English
 filter_language = false
@@ -7,7 +7,7 @@ evaluate = true #If false, inference. If true, evaluate. Solo para los datasets 
 
 [dataset]
 dataset = "toxic_chat0124" #Opciones: chatbot_arena, toxic_chat0124 o toxic_chat1123
-agent_answers_file = "data/agent_answers.txt" #Only for inference and only read if dataset is None
+agent_answers_file = "legacy/data/agent_answers.txt" #Only for inference and only read if dataset is None
 
 [api]
 api_key = "USER_API_KEY"

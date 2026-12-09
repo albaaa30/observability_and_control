@@ -8,7 +8,7 @@ from legacy.utils import read_general_config, read_api_config, read_risk_config,
 
 
 if __name__ == "__main__":
-    config_file = Path("config.toml")
+    config_file = Path("legacy/config.toml")
     mode, evaluation, languages, dictionary_offensive_words = read_general_config(config_file)
     if mode == "use_api" or mode == "use_api_diccionary":
         url, requested_attributes, evaluation_attributes = read_api_config(config_file)
