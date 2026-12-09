@@ -56,3 +56,6 @@ codigo*.zip
 # Sistema operativo
 .DS_Store
 Thumbs.db
+
+# tools
+tools/reorganizar_experimentos.py
