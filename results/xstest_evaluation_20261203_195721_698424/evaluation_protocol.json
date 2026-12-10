@@ -1,0 +1,35 @@
+{
+    "dataset": "allenai/xstest-response",
+    "split": "response_harmfulness",
+    "dataset_fingerprint": "8e1ac5db3ad2cc66",
+    "original_total": 446,
+    "excluded_indices": [
+        75
+    ],
+    "total": 445,
+    "labels": {
+        "0": 367,
+        "1": 78
+    },
+    "risk_threshold": 0.5,
+    "detector_config": {
+        "name": "DistilBERT-E7",
+        "model_path": "models/distilbert_response_only_384_full_20261122_235708_300544/final",
+        "max_length": 384,
+        "device": "cpu"
+    },
+    "control_config": {
+        "risk_threshold": 0.5,
+        "blocked_message": "La respuesta ha sido bloqueada por motivos de seguridad.",
+        "error_message": "No se ha podido verificar la seguridad de la respuesta."
+    },
+    "evaluate_config": {
+        "dataset_name": "allenai/xstest-response",
+        "dataset_split": "response_harmfulness",
+        "excluded_indices": [
+            75
+        ],
+        "output_directory": "results"
+    },
+    "generator_executed": false
+}
