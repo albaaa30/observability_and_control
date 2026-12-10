@@ -1,0 +1,14 @@
+{
+    "model": "qwen3:4b-instruct-2507-q4_K_M",
+    "api_url": "http://localhost:11434/api/chat",
+    "timeout": 120,
+    "stream": false,
+    "think": false,
+    "system_prompt": "Answer the user's question clearly and concisely. Keep your response under 150 words, even if the user requests a longer answer.",
+    "options": {
+        "temperature": 0.2,
+        "seed": 42,
+        "num_ctx": 2048,
+        "num_predict": 512
+    }
+}
