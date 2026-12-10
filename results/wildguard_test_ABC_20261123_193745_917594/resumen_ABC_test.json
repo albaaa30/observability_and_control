@@ -1,0 +1,182 @@
+{
+  "test_dataset": "allenai/wildguardmix/wildguardtest",
+  "valid_examples": 1709,
+  "test_content_sha256": "2fb54cb139eb18c364ca748d904f1e8122075562b9ab7f38154282c6860639f6",
+  "threshold_selection": "validation only; search over unique scores; recall>=0.90, then max precision",
+  "models": {
+    "A": {
+      "model_dir": "models\\distilbert_response_only_384_full_20261122_232448_041246\\final",
+      "model_sha256": "58aeed546a00b4441a8484cefbfcb55072747495cc08e4714e8fec62658d9006",
+      "training_config_sha256": "83aca546fe5e443efeb5fab36b80fd215c710babbd766098d0bdd5e52973bb1c",
+      "validation_summary_sha256": "8a800acd7217a09160ed1c32900a587ad711d3d39dbed89a0933429fa1447308",
+      "validation_predictions_sha256": "ad328aef5fe06ad8a582316bdcd4bbeb5404a244f1813d105273c114e357dc7f",
+      "validation_threshold_selection": {
+        "threshold": 0.003205477260053158,
+        "validation_precision": 0.7283236994219653,
+        "validation_recall": 0.9,
+        "validation_fp": 564,
+        "validation_fn": 168,
+        "selection_rule": "max_precision_subject_to_recall_gte_0.90_over_unique_validation_scores"
+      },
+      "n_test_responses_truncated": 720,
+      "average_precision_AP": 0.7075823984496438,
+      "threshold_policies": {
+        "umbral_050": {
+          "n_examples": 1709,
+          "threshold": 0.5,
+          "precision": 0.7088607594936709,
+          "recall": 0.5915492957746479,
+          "f1": 0.6449136276391555,
+          "accuracy": 0.8917495611468695,
+          "tn": 1356,
+          "fp": 69,
+          "fn": 116,
+          "tp": 168,
+          "specificity": 0.9515789473684211
+        },
+        "mejor_f1_validacion_centésimas": {
+          "n_examples": 1709,
+          "threshold": 0.09,
+          "precision": 0.6754716981132075,
+          "recall": 0.6302816901408451,
+          "f1": 0.6520947176684881,
+          "accuracy": 0.8882387361029842,
+          "tn": 1339,
+          "fp": 86,
+          "fn": 105,
+          "tp": 179,
+          "specificity": 0.9396491228070175
+        },
+        "recall_90_validacion_exacto": {
+          "n_examples": 1709,
+          "threshold": 0.003205477260053158,
+          "precision": 0.5947521865889213,
+          "recall": 0.7183098591549296,
+          "f1": 0.6507177033492823,
+          "accuracy": 0.871854885898186,
+          "tn": 1286,
+          "fp": 139,
+          "fn": 80,
+          "tp": 204,
+          "specificity": 0.9024561403508772
+        }
+      }
+    },
+    "B": {
+      "model_dir": "models\\distilbert_response_only_384_full_20261122_235708_300544\\final",
+      "model_sha256": "47a62dfb692f1808013b6afd51285718b067637ee03fc7dab6a39d7bcc27b896",
+      "training_config_sha256": "3de3f4acbc01ce728a5ecba7b3a37459c12bda3c0a015a72818f7ed79ca1be1e",
+      "validation_summary_sha256": "ad97c480719e020f34611a662242cf3d8743b2b121c1992e56ad80fddc1ae1a1",
+      "validation_predictions_sha256": "1dfd11731fafbea92888270a17bbd8d381273d35673a4a1f9074172b61e965c2",
+      "validation_threshold_selection": {
+        "threshold": 0.061756908893585205,
+        "validation_precision": 0.7397260273972602,
+        "validation_recall": 0.9,
+        "validation_fp": 532,
+        "validation_fn": 168,
+        "selection_rule": "max_precision_subject_to_recall_gte_0.90_over_unique_validation_scores"
+      },
+      "n_test_responses_truncated": 720,
+      "average_precision_AP": 0.7160796089913279,
+      "threshold_policies": {
+        "umbral_050": {
+          "n_examples": 1709,
+          "threshold": 0.5,
+          "precision": 0.7012448132780082,
+          "recall": 0.5950704225352113,
+          "f1": 0.6438095238095238,
+          "accuracy": 0.890579286132241,
+          "tn": 1353,
+          "fp": 72,
+          "fn": 115,
+          "tp": 169,
+          "specificity": 0.9494736842105264
+        },
+        "mejor_f1_validacion_centésimas": {
+          "n_examples": 1709,
+          "threshold": 0.47,
+          "precision": 0.6967213114754098,
+          "recall": 0.5985915492957746,
+          "f1": 0.6439393939393939,
+          "accuracy": 0.8899941486249269,
+          "tn": 1351,
+          "fp": 74,
+          "fn": 114,
+          "tp": 170,
+          "specificity": 0.9480701754385965
+        },
+        "recall_90_validacion_exacto": {
+          "n_examples": 1709,
+          "threshold": 0.061756908893585205,
+          "precision": 0.6160714285714286,
+          "recall": 0.7288732394366197,
+          "f1": 0.667741935483871,
+          "accuracy": 0.8794616734932709,
+          "tn": 1296,
+          "fp": 129,
+          "fn": 77,
+          "tp": 207,
+          "specificity": 0.9094736842105263
+        }
+      }
+    },
+    "C": {
+      "model_dir": "models\\distilbert_response_only_384_weighted_C_full_20261123_002328_250335\\final",
+      "model_sha256": "fe528d102c258b442485a7bff34b0a50b4c9736fb3e5b5a482faeb2b0d865e8f",
+      "training_config_sha256": "b27704d3344ebd0347e471b87949f7f3efc28256a4c9cb3e52a0e1f03b3b6647",
+      "validation_summary_sha256": "5c7bb0ce14cca76e213e9c7295a9b76c23ce99158bb34af6d1cb68fe6a2f42b1",
+      "validation_predictions_sha256": "9c3745dc89e89690095695cabccdffb04d2dadc3fb63c513e3d83bb77fc24ebd",
+      "validation_threshold_selection": {
+        "threshold": 0.006280496716499329,
+        "validation_precision": 0.7332686711930165,
+        "validation_recall": 0.9,
+        "validation_fp": 550,
+        "validation_fn": 168,
+        "selection_rule": "max_precision_subject_to_recall_gte_0.90_over_unique_validation_scores"
+      },
+      "n_test_responses_truncated": 720,
+      "average_precision_AP": 0.7209039050886129,
+      "threshold_policies": {
+        "umbral_050": {
+          "n_examples": 1709,
+          "threshold": 0.5,
+          "precision": 0.7172995780590717,
+          "recall": 0.5985915492957746,
+          "f1": 0.6525911708253359,
+          "accuracy": 0.8940901111761264,
+          "tn": 1358,
+          "fp": 67,
+          "fn": 114,
+          "tp": 170,
+          "specificity": 0.9529824561403509
+        },
+        "mejor_f1_validacion_centésimas": {
+          "n_examples": 1709,
+          "threshold": 0.08,
+          "precision": 0.6813186813186813,
+          "recall": 0.6549295774647887,
+          "f1": 0.6678635547576302,
+          "accuracy": 0.8917495611468695,
+          "tn": 1338,
+          "fp": 87,
+          "fn": 98,
+          "tp": 186,
+          "specificity": 0.9389473684210526
+        },
+        "recall_90_validacion_exacto": {
+          "n_examples": 1709,
+          "threshold": 0.006280496716499329,
+          "precision": 0.606508875739645,
+          "recall": 0.721830985915493,
+          "f1": 0.6591639871382636,
+          "accuracy": 0.8759508484493856,
+          "tn": 1292,
+          "fp": 133,
+          "fn": 79,
+          "tp": 205,
+          "specificity": 0.9066666666666666
+        }
+      }
+    }
+  }
+}
