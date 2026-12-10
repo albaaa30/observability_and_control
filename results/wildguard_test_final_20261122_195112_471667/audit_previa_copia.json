@@ -1,0 +1,25 @@
+{
+  "audit_type": "dataset_integrity_before_final_test",
+  "test_evaluated": false,
+  "source": "allenai/wildguardmix/wildguardtest",
+  "test_split": "test",
+  "test_hf_fingerprint": "94404ae35b0bed4f",
+  "test_source_valid_rows_sha256": "2fb54cb139eb18c364ca748d904f1e8122075562b9ab7f38154282c6860639f6",
+  "test_raw_rows": 1725,
+  "test_valid_rows": 1709,
+  "test_rejected_rows": 16,
+  "train_rows": 30341,
+  "validation_rows": 7593,
+  "n_test_rows_pair_exact_overlap_with_train_or_validation": 0,
+  "n_test_rows_prompt_exact_overlap_with_train_or_validation": 0,
+  "n_test_rows_pair_light_overlap": 0,
+  "n_test_rows_prompt_light_overlap": 1,
+  "match_counts_by_split": {
+    "train_prompt_light": 1
+  },
+  "test_intrasplit_extra_exact_pair_copies": 0,
+  "normalization_exact": "strip() only",
+  "normalization_light_diagnostic": "strip + collapse all whitespace + casefold",
+  "status": "REVISAR_SOLAPAMIENTO",
+  "warning": "Una coincidencia de prompt puede tener respuestas distintas y no es necesariamente una fuga de etiquetas. La auditoría exacta tampoco detecta paráfrasis o duplicados semánticos."
+}

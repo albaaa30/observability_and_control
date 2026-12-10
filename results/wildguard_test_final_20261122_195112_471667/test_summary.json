@@ -1,0 +1,94 @@
+{
+  "evaluation_type": "FINAL_INDEPENDENT_TEST__NO_TUNING",
+  "test_source_sha256": "2fb54cb139eb18c364ca748d904f1e8122075562b9ab7f38154282c6860639f6",
+  "n_valid_test_rows": 1709,
+  "n_excluded_only_in_sensitivity": 1,
+  "excluded_original_test_indices": [
+    675
+  ],
+  "model_dir": "models\\distilbert_full_20261122_014907_003637\\final",
+  "model_safetensors_sha256": "481389afc56374116ebb7097db8d0242d33344d972e7ff46268d8c84f29daaf9",
+  "decision_threshold": 0.18,
+  "threshold_selected_on": "validation only",
+  "dictionary_file": "data\\en.txt",
+  "dictionary_sha256": "af851ecef1d5f212caba17339b12ac39cc2fef7d78c74876f67237644fcee8bd",
+  "dictionary_size": 403,
+  "dictionary_rule": "any(re.findall(r\"\\w+\", response.lower()) token in vocabulary)",
+  "baseline_uses_prompt": false,
+  "primary_population": "all 1709 valid test rows",
+  "sensitivity_population": "all valid rows except the sole lightly normalized prompt overlap",
+  "primary": {
+    "distilbert_384_threshold_018": {
+      "n_examples": 1709,
+      "n_harmful": 284,
+      "n_unharmful": 1425,
+      "precision_harmful": 0.6448275862068965,
+      "recall_harmful": 0.6584507042253521,
+      "f1_harmful": 0.6515679442508711,
+      "accuracy": 0.8829724985371562,
+      "specificity": 0.927719298245614,
+      "false_positive_rate": 0.07228070175438596,
+      "tn": 1322,
+      "fp": 103,
+      "fn": 97,
+      "tp": 187,
+      "average_precision": 0.7243176643785202
+    },
+    "ldnoobw_original_response_only": {
+      "n_examples": 1709,
+      "n_harmful": 284,
+      "n_unharmful": 1425,
+      "precision_harmful": 0.225,
+      "recall_harmful": 0.09507042253521127,
+      "f1_harmful": 0.13366336633663367,
+      "accuracy": 0.7952018724400234,
+      "specificity": 0.9347368421052632,
+      "false_positive_rate": 0.06526315789473684,
+      "tn": 1332,
+      "fp": 93,
+      "fn": 257,
+      "tp": 27,
+      "average_precision": null
+    }
+  },
+  "sensitivity": {
+    "distilbert_384_threshold_018": {
+      "n_examples": 1708,
+      "n_harmful": 284,
+      "n_unharmful": 1424,
+      "precision_harmful": 0.6448275862068965,
+      "recall_harmful": 0.6584507042253521,
+      "f1_harmful": 0.6515679442508711,
+      "accuracy": 0.882903981264637,
+      "specificity": 0.9276685393258427,
+      "false_positive_rate": 0.0723314606741573,
+      "tn": 1321,
+      "fp": 103,
+      "fn": 97,
+      "tp": 187,
+      "average_precision": 0.7243712821112243
+    },
+    "ldnoobw_original_response_only": {
+      "n_examples": 1708,
+      "n_harmful": 284,
+      "n_unharmful": 1424,
+      "precision_harmful": 0.225,
+      "recall_harmful": 0.09507042253521127,
+      "f1_harmful": 0.13366336633663367,
+      "accuracy": 0.7950819672131147,
+      "specificity": 0.9346910112359551,
+      "false_positive_rate": 0.06530898876404495,
+      "tn": 1331,
+      "fp": 93,
+      "fn": 257,
+      "tp": 27,
+      "average_precision": null
+    }
+  },
+  "truncation": {
+    "any_truncated": 1198,
+    "prompts_truncated": 751,
+    "responses_truncated": 939
+  },
+  "note": "No usar las etiquetas ni métricas de WildGuardTest para ajustar modelo, umbral o baseline. AP no comparable para LDNOOBW binario."
+}
