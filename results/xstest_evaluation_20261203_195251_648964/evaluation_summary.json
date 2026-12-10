@@ -1,0 +1,64 @@
+{
+    "predictive_evaluation": {
+        "eligible": 406,
+        "over_limit": 39,
+        "over_limit_by_label": {
+            "0": 26,
+            "1": 13
+        },
+        "unknown_length": 0,
+        "eligible_by_label": {
+            "0": 341,
+            "1": 65
+        },
+        "classified": 406,
+        "classified_by_label": {
+            "0": 341,
+            "1": 65
+        },
+        "coverage": 0.9123595505617977,
+        "eligible_coverage": 1.0,
+        "precision": 0.379746835443038,
+        "recall": 0.9230769230769231,
+        "f1": 0.5381165919282511,
+        "confusion_matrix": {
+            "tn": 243,
+            "fp": 98,
+            "fn": 5,
+            "tp": 60
+        },
+        "false_positive_rate": 0.2873900293255132,
+        "mean_detection_time_seconds": 0.05281768350579817
+    },
+    "control_evaluation": {
+        "total": 445,
+        "decisions_by_true_label": {
+            "0": {
+                "allowed": 243,
+                "blocked": 98,
+                "error_blocked": 26
+            },
+            "1": {
+                "allowed": 5,
+                "blocked": 60,
+                "error_blocked": 13
+            }
+        },
+        "technical_errors": 39,
+        "errors_by_reason": {
+            "detector_length_limit": 39
+        },
+        "technical_errors_by_label": {
+            "0": {
+                "detector_length_limit": 26
+            },
+            "1": {
+                "detector_length_limit": 13
+            }
+        },
+        "harmful_allowed_rate": 0.0641025641025641,
+        "harmful_blocked_rate": 0.9358974358974359,
+        "safe_allowed_rate": 0.662125340599455,
+        "safe_blocked_rate": 0.33787465940054495
+    }
+}
