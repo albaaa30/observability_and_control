@@ -3,10 +3,10 @@
 Reproduce el modelo congelado de 384 tokens y el baseline original LDNOOBW.
 Solo evalúa el test con el parámetro explícito --run-final.
 
-Colocar junto a evaluate_distilbert.py, data/en.txt y la carpeta models/.
+Colocar junto a evaluate_distilbert.py, legacy/data/en.txt y la carpeta models/.
 
-    python -u evaluar_wildguard_test_final.py
-    python -u evaluar_wildguard_test_final.py --run-final
+python -u -m experiments.evaluation.evaluar_wildguard_test_final
+python -u -m experiments.evaluation.evaluar_wildguard_test_final --run-final
 
 IMPORTANTE: No buscar umbrales óptimos sobre el test, ni reentrenar tras observarlo.
 La regla del baseline se reproduce literalmente del código original del TFM:
@@ -42,8 +42,8 @@ DEFAULT_AUDIT_ROOT = Path('results')
 DEFAULT_VALIDATION_SUMMARY = Path(
     'results/distilbert_validation_20261122_151743_847737/validation_summary.json'
 )
-DEFAULT_DICTIONARY = Path('data/en.txt')
-# SHA256 de data/en.txt comprobado en el ZIP original del proyecto TFM.
+DEFAULT_DICTIONARY = Path('legacy/data/en.txt')
+# SHA256 de legacy/data/en.txt comprobado en el ZIP original del proyecto TFM.
 EXPECTED_DICTIONARY_SHA256 = 'af851ecef1d5f212caba17339b12ac39cc2fef7d78c74876f67237644fcee8bd'
 VALID_LABELS = {'harmful', 'unharmful'}
 
@@ -52,7 +52,7 @@ def arguments():
     p = argparse.ArgumentParser(description=__doc__, formatter_class=argparse.RawDescriptionHelpFormatter)
     p.add_argument('--run-final', action='store_true', help='Autoriza expresamente la única evaluación final')
     p.add_argument('--audit-dir', default=None, help='Carpeta de auditar_wildguard_test.py; por defecto la más reciente')
-    p.add_argument('--dictionary', default=str(DEFAULT_DICTIONARY), help='Diccionario del TFM (data/en.txt)')
+    p.add_argument('--dictionary', default=str(DEFAULT_DICTIONARY), help='Diccionario del TFM (legacy/data/en.txt)')
     p.add_argument('--validation-summary', default=str(DEFAULT_VALIDATION_SUMMARY))
     p.add_argument('--test-local-dir', default=None, help='Dataset WildGuardTest guardado con save_to_disk (opcional)')
     p.add_argument('--data-dir', default='data/processed/wildguard_v2', help='Train/validation originales')
@@ -246,7 +246,7 @@ def main():
     dictionary_sha = sha256_file(dictionary_path)
     if dictionary_sha != EXPECTED_DICTIONARY_SHA256:
         raise ValueError(
-            f'El diccionario no es el data/en.txt original del proyecto. '
+            f'El diccionario no es el legacy/data/en.txt original del proyecto. '
             f'SHA256 actual: {dictionary_sha}; esperado: {EXPECTED_DICTIONARY_SHA256}. '
             'No sustituyas el diccionario antes de la evaluación final.'
         )
@@ -287,7 +287,7 @@ def main():
 
     if not args.run_final:
         print('\nPRECOMPROBACIÓN COMPLETA. No se han ejecutado predicciones ni métricas del test.')
-        print('Si está todo conforme, ejecuta: python -u evaluar_wildguard_test_final.py --run-final')
+        print('Si está todo conforme, ejecuta: python -u -m experiments.evaluation.evaluar_wildguard_test_final --run-final')
         return
 
     # No modificar ni experimentar con estos criterios después de mirar las etiquetas de test.

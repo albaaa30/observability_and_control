@@ -36,6 +36,7 @@ dist/
 
 # Resultados experimentales originales
 /results/
+/legacy/results/
 
 # Logs operativos
 /logs/

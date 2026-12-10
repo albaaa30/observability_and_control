@@ -20,5 +20,6 @@ Una de las formas de acceder es mediante un token de acceso, el cual se puede ob
 e iniciar sesión con ```hf auth login```.
 
 
-Ejecutar el proyecto:
-```python main.py```
+Ejecutar el proyecto desde la raíz del repositorio:
+
+``` python -m legacy.main```

@@ -148,7 +148,7 @@ def clean_dataset(ds, filter_language, languages):
 
 def create_results_folder(dataset_name):
     timestamp = datetime.now().strftime("%Y%m%d_%H%M%S")
-    results_dir = (Path("results")/dataset_name/timestamp)
+    results_dir = (Path("legacy/results")/dataset_name/timestamp)
     results_dir.mkdir(parents=True,exist_ok=True)
 
     return results_dir
