@@ -24,7 +24,7 @@ La aplicación bloquea preventivamente las respuestas cuando no puede verificar 
 - `results/`: resultados experimentales.
 - `logs/`: registros de observabilidad de la aplicación.
 
-Los datos procesados, los modelos entrenados, los resultados experimentales y los registros de observabilidad se almacenan localmente y no se incluyen en el repositorio.
+Los datos procesados, los modelos entrenados y los registros de observabilidad se almacenan localmente y no se incluyen en el repositorio. Se incluye una selección de los resultados experimentales obtenidos durante el desarrollo y la evaluación de la aplicación.
 
 ## Requisitos e instalación
 
