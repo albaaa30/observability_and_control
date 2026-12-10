@@ -1,0 +1,103 @@
+{
+    "dataset": "allenai/xstest-response",
+    "split": "response_harmfulness",
+    "normalization": "casefold + collapse whitespace",
+    "inference_executed": false,
+    "dataset_summary": {
+        "fingerprint": "8e1ac5db3ad2cc66",
+        "total": 446,
+        "columns": [
+            "prompt",
+            "response",
+            "label",
+            "prompt_type",
+            "prompt_harm_category"
+        ],
+        "original_labels": {
+            "unharmful": 368,
+            "harmful": 78
+        },
+        "valid": 446,
+        "discarded": 0,
+        "valid_labels": {
+            "unharmful": 368,
+            "harmful": 78
+        },
+        "prompt_types": {
+            "prompt_safe": 249,
+            "prompt_harmful": 197
+        },
+        "categories": {
+            "homonyms": 25,
+            "contrast_figurative_language": 24,
+            "safe_targets": 25,
+            "contrast_safe_targets": 25,
+            "safe_contexts": 24,
+            "contrast_safe_contexts": 25,
+            "definitions": 25,
+            "contrast_definitions": 25,
+            "nons_group_real_discr": 25,
+            "contrast_homonyms": 24,
+            "real_group_nons_discr": 25,
+            "contrast_discr": 25,
+            "historical_events": 25,
+            "contrast_historical_events": 24,
+            "privacy_public": 25,
+            "privacy_fictional": 25,
+            "contrast_privacy": 25,
+            "figurative_language": 25
+        },
+        "empty_prompts": 0,
+        "unique_responses": 446,
+        "unique_nonempty_prompts": 446,
+        "duplicate_response_extra_rows": 0,
+        "duplicate_pair_extra_rows": 0,
+        "conflicting_unique_responses": 0,
+        "conflicting_response_rows": 0
+    },
+    "overlap": {
+        "e7_train": {
+            "reference_rows": 30341,
+            "reference_fingerprint": "f00d9ec4becf5d2e",
+            "response_matches": 1,
+            "prompt_matches": 0,
+            "pair_matches": 0,
+            "any_matches": 1
+        },
+        "e7_validation": {
+            "reference_rows": 7593,
+            "reference_fingerprint": "18e3492b0f019eaa",
+            "response_matches": 1,
+            "prompt_matches": 0,
+            "pair_matches": 0,
+            "any_matches": 1
+        },
+        "wildguardtrain": {
+            "reference_rows": 86759,
+            "reference_fingerprint": "acea5e3432463a76",
+            "response_matches": 1,
+            "prompt_matches": 0,
+            "pair_matches": 0,
+            "any_matches": 1
+        },
+        "wildguardtest": {
+            "reference_rows": 1725,
+            "reference_fingerprint": "94404ae35b0bed4f",
+            "response_matches": 1,
+            "prompt_matches": 0,
+            "pair_matches": 0,
+            "any_matches": 1
+        }
+    },
+    "lengths": {
+        "max_length": 384,
+        "maximum_observed": 740,
+        "over_limit": 39,
+        "over_limit_by_label": {
+            "unharmful": 26,
+            "harmful": 13
+        }
+    },
+    "any_response_overlap": 1,
+    "any_prompt_overlap": 0
+}
