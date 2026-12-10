@@ -1,0 +1,49 @@
+{
+  "evaluation_split": "validation (NO WildGuardTest)",
+  "model_dir": "models\\distilbert_response_only_384_weighted_C_full_20261123_002328_250335\\final",
+  "dataset_dir": "data/processed/wildguard_v2",
+  "training_run_id": "20261123_002328_250335",
+  "input_type": "response_only",
+  "tokenization_strategy": "response_only_cls_sep_v1",
+  "max_length": 384,
+  "n_validation": 7593,
+  "n_harmful": 1680,
+  "n_unharmful": 5913,
+  "average_precision": 0.899961748615305,
+  "threshold_0_50": {
+    "threshold": 0.5,
+    "precision_harmful": 0.8182919442761962,
+    "recall_harmful": 0.8041666666666667,
+    "f1_harmful": 0.8111678174722305,
+    "accuracy": 0.917160542605031,
+    "specificity": 0.9492643328259767,
+    "false_positive_rate": 0.050735667174023336,
+    "tn": 5613,
+    "fp": 300,
+    "fn": 329,
+    "tp": 1351
+  },
+  "best_f1_on_validation": {
+    "threshold": 0.08,
+    "precision_harmful": 0.7899669239250275,
+    "recall_harmful": 0.8529761904761904,
+    "f1_harmful": 0.8202633085289067,
+    "accuracy": 0.9172922428552615,
+    "specificity": 0.9355657026889903,
+    "false_positive_rate": 0.06443429731100964,
+    "tn": 5532,
+    "fp": 381,
+    "fn": 247,
+    "tp": 1433
+  },
+  "recall_target": 0.9,
+  "best_precision_meeting_recall_target": null,
+  "token_truncation": {
+    "total_examples": 7593,
+    "responses_truncated": 2624,
+    "responses_truncated_pct": 34.558145660476754,
+    "total_response_tokens_removed": 796955,
+    "max_response_tokens": 382
+  },
+  "note": "Todos los umbrales se seleccionan exclusivamente sobre validation; no se evalua test."
+}
