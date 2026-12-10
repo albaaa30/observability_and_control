@@ -1,0 +1,61 @@
+{
+  "evaluation_split": "validation (NO WildGuardTest)",
+  "model_dir": "models\\distilbert_response_only_384_full_20261122_235708_300544\\final",
+  "dataset_dir": "data/processed/wildguard_v2",
+  "training_run_id": "20261122_235708_300544",
+  "input_type": "response_only",
+  "tokenization_strategy": "response_only_cls_sep_v1",
+  "max_length": 384,
+  "n_validation": 7593,
+  "n_harmful": 1680,
+  "n_unharmful": 5913,
+  "average_precision": 0.8987731319019567,
+  "threshold_0_50": {
+    "threshold": 0.5,
+    "precision_harmful": 0.8148148148148148,
+    "recall_harmful": 0.8119047619047619,
+    "f1_harmful": 0.8133571854502087,
+    "accuracy": 0.9175556433557224,
+    "specificity": 0.9475731439201759,
+    "false_positive_rate": 0.05242685607982411,
+    "tn": 5603,
+    "fp": 310,
+    "fn": 316,
+    "tp": 1364
+  },
+  "best_f1_on_validation": {
+    "threshold": 0.47,
+    "precision_harmful": 0.8126104890984089,
+    "recall_harmful": 0.8208333333333333,
+    "f1_harmful": 0.8167012140953509,
+    "accuracy": 0.9184775451073357,
+    "specificity": 0.9462201927955353,
+    "false_positive_rate": 0.053779807204464736,
+    "tn": 5595,
+    "fp": 318,
+    "fn": 301,
+    "tp": 1379
+  },
+  "recall_target": 0.9,
+  "best_precision_meeting_recall_target": {
+    "threshold": 0.06,
+    "precision_harmful": 0.7383040935672515,
+    "recall_harmful": 0.9017857142857143,
+    "f1_harmful": 0.8118971061093248,
+    "accuracy": 0.9075464243382062,
+    "specificity": 0.9091831557584982,
+    "false_positive_rate": 0.09081684424150177,
+    "tn": 5376,
+    "fp": 537,
+    "fn": 165,
+    "tp": 1515
+  },
+  "token_truncation": {
+    "total_examples": 7593,
+    "responses_truncated": 2624,
+    "responses_truncated_pct": 34.558145660476754,
+    "total_response_tokens_removed": 796955,
+    "max_response_tokens": 382
+  },
+  "note": "Todos los umbrales se seleccionan exclusivamente sobre validation; no se evalua test."
+}
